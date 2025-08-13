@@ -1,0 +1,22 @@
+{
+  "product_folder": "C:\\ch_project\\box_recommendation\\DATA\\01.원천데이터\\01_입고물품\\11_패션잡화\\01_남성가방\\11010104_1444000011038",
+  "total_images": 6,
+  "integrated_size": {
+    "length": 30.911481102900016,
+    "width": 29.383766794536267,
+    "height": 17.575313061118337
+  },
+  "final_recommendation": {
+    "recommended_size": "small",
+    "box_info": {
+      "name": "소형 박스",
+      "max_size": 40,
+      "max_weight": 5.0
+    },
+    "confidence": 0.6489213413212885
+  },
+  "individual_distribution": {
+    "small": 5,
+    "medium": 1
+  }
+}
